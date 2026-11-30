@@ -1,0 +1,9 @@
+{
+  "name": "Orunika বাংলা উপন্যাস",
+  "short_name": "Orunika",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8eaf2",
+  "theme_color": "#f8eaf2",
+  "icons": []
+}
